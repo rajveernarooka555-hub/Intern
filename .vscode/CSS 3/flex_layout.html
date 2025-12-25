@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flex Layout</title>
+    <style>
+      body {
+        display: flex;
+        /*align-items: center;*/
+        /*justify-content: space-evenly;*/
+        min-height: 600px;
+        /*flex-wrap: wrap;*/
+        align-content: space-evenly;
+        flex-shrink: 2rem;
+      }
+      .box {
+        height: 100px;
+        width: 100px;
+        background-color: rgb(187, 115, 21);
+        font-size: 2 rem;
+        flex-shrink: 1;
+        flex-grow: 1;
+        border: 2px solid;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #box1 {
+        flex: 2 2;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="box1" class="box">1</div>
+    <div class="box">2</div>
+    <div class="box">3</div>
+    <div class="box">4</div>
+    <div class="box">5</div>
+  </body>
+</html>

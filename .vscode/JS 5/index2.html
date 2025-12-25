@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fetch Exercise</title>
+</head>
+<body>
+    <div class="container">
+        <p id="displayJokes"></p>
+        <button id="generateJokes">Generate Jokes</button>
+    </div>
+    <script>
+        let para = document.getElementById("displayJokes");
+        let btn = document.getElementById("generateJokes");
+        let jokes = async function () {
+            const res = await fetch(`https://api.freeapi.app/api/v1/public/randomjokes/joke/random`);
+            const data = await res.json();
+             console.log(data.data.content);
+             para.textContent = data.data.content;
+        };
+        btn.addEventListener("click", jokes);
+       
+    </script>
+</body>
+</html>

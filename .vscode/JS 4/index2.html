@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example of DOM</title>
+    <style>
+        .highlight{
+            background-color: yellow;
+            color: black;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <!--Example of DOM -->
+    <!--Example 1. Accessing the DOM -->
+    <section id="example-1">
+    <h2> Accessing DOM Elements</h2>
+    <p id="myParagraph"> This a paragraph will change by clicking the button.</p>
+    <button id="changetextbutton"> Change Text</button> 
+    </section>   
+    <!--Example 2. Transversing a DOM-->
+    <section id="example-2">
+        <h2>Traversing DOM</h2>
+        <ul id="citieslist">
+            <li>Chennai</li>
+            <li>Kolkata</li>
+            <li>Mumbai</li>
+        </ul>
+        <button id="firstcityhighlighter">Highlight the first city</button>
+    </section>
+    <!--Example 3. Manipulating DOM-->
+    <section id="example-3">
+        <h2>Manipulating DOM</h2>
+        <div id="coffeeorder">
+            <span id="coffeetype">Latte</span>
+        </div>
+        <br>
+        <button id="changeOrder">Change order to Espresso</button>
+    </section>
+    <!--Example 4. Creating & inserting elements-->
+    <section id="example-4">
+        <h2>Creating & Inserting Elements</h2>
+        <button id="addnewitem">Add a new item to your shoppinglist</button>
+        <ul id="shoppinglist">
+            <li>bread</li>
+            <li>milk</li>
+            <li>butter</li>
+        </ul>
+        
+        <!--Example 5 Removing DOM Elements-->
+    <section id="example-5">
+        <h2>Removing DOM Elements</h2>
+        <ul id="tasklist">
+            <li>Task 1</li>
+            <li>Task 2</li>
+            <li>Task 3</li>
+        </ul>
+       <button id="removelasttask">Remove last task</button>
+    </section>
+
+    <!--Example 6. Event Handling-->
+    <section id="example-6">
+        <h2>Event handling in the DOM</h2>
+        <button id="clickmebutton">Click me</button>
+    </section>
+
+    <!--Example 7. Event Delegation-->
+     <section id="example-7">
+        <h2>Event Delegation</h2>
+        <ul id="chocolatelist">
+            <li id="darkchocolate">Dark Chocolate</li>
+            <li id="milkchocolate">Milk Chocolate</li>
+            <li id="whitechocolate">White Chocolate</li>
+        </ul>
+        <p>Click on a chocolate to select.</p>
+     </section>
+
+    <!--Example 8. Form handling-->
+    <section id="example-8">
+        <h2>Form Handling</h2>
+        <form id="feedbackForm">
+        <label for="feedbackInput">Your Feedback</label>
+        <input type="text" id="feedbackInput" placeholder="Enter feedback">
+        <button type="submit" id="submit">Submit Feedback</button>
+        </form>
+        <p id="feedbackDisplay"></p>
+    </section>
+
+    <!--DOM Content Loaded -->
+    <section id="example-9">
+        <h2>DOM Content Loaded</h2>
+        <p id="domstatus">Waiting for DOM content to load</p>
+        </section>
+        <!--CSS Manipulation-->
+        <section id="example-10">
+            <h2>CSS class Manipulation</h2>
+            <p id="descriptiontext">This text will change color.</p>
+            <button id="togglehighlight">Toggle Highlight</button>
+        </section>
+    <script src="script_exp.js"></script> 
+</body>
+</html>

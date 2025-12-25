@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Object Model</title>
+</head>
+<body>
+    <h2 id="head">Document Object Model</h2>
+    <button>Click</button>
+    <script>
+         let heading = window.document.getElementById("head");
+         let heading2 = window.document.getElementsByClassName("");
+         console.dir(heading);
+         //heading.style.color = "red";
+         console.log(heading.textContent);
+
+         document.querySelector("button").addEventListener("click", () => {
+            heading.style.color = "blue";
+        });
+
+
+    </script>
+</body>
+</html>
